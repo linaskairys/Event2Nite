@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { collection, query, getDocs, doc, deleteDoc, addDoc } from 'firebase/firestore';
 import { db } from '../firebase';
 import './ManagerApproval.css';
+import dividerImage from '../assets/divider.png';
 
 function ManagerApproval() {
     const [requests, setRequests] = useState([]);
@@ -167,14 +168,14 @@ function ManagerApproval() {
                 <div className="modal-overlay">
                     <div className="modal details-modal">
                         <h3>Manager Request Details</h3>
-                        <img src="/src/assets/divider.png" alt="divider" className="modal-divider"/>
+                        <img src={dividerImage} alt="divider" className="modal-divider"/>
                         <div style={{ marginBottom: '1rem' }}>
                             <h4>Name: {selectedDetailsRequest.name || 'Unnamed'}</h4>
                             <h4>Organiser Name: {selectedDetailsRequest.organiserName || 'Not provided'}</h4>
                             <h4>Email: {selectedDetailsRequest.email}</h4>
                         </div>
                         <p><strong>Reason:</strong> {selectedDetailsRequest.reason}</p>
-                        <img src="/src/assets/divider.png" alt="divider" className="modal-divider"/>
+                        <img src={dividerImage} alt="divider" className="modal-divider"/>
                         <div className="modal-actions">
                             <button className="btn-cancel" onClick={() => { setShowDetailsModal(false); setSelectedDetailsRequest(null); }}>Close</button>
                         </div>

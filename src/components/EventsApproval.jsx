@@ -4,6 +4,8 @@ import { collection, query, where, getDocs, doc, updateDoc, deleteDoc } from 'fi
 import { db } from '../firebase';
 import './EventsApproval.css';
 import EventMap from './EventMap';
+import dividerImage from '../assets/divider.png';
+
 const toDate = (val) => {
     if (!val) return null;
     if (typeof val?.toDate === 'function') return val.toDate();
@@ -254,7 +256,7 @@ function EventsApproval() {
                 <div className="modal-overlay">
                     <div className="modal details-modal">
                         <h3>{selectedDetailsEvent.name || 'Event Details'}</h3>
-                        <img src="/src/assets/divider.png" alt="divider" className="modal-divider"/>
+                        <img src={dividerImage} alt="divider" className="modal-divider"/>
                         <div className="modal-field-grid">
                             <div>
                                 <h4>Date</h4>
@@ -298,12 +300,12 @@ function EventsApproval() {
                             </div>
                         </div>
                         <EventDetailsMap event={selectedDetailsEvent} />
-                        <img src="/src/assets/divider.png" alt="divider" className="modal-divider"/>
+                        <img src={dividerImage} alt="divider" className="modal-divider"/>
                         <h4>Information regarding the event</h4>
                         <p><strong>Organiser:</strong> {organiserNameLabel}</p>
                         <p><strong>Type:</strong> {selectedDetailsEvent.type || selectedDetailsEvent.genre || 'No type specified'}</p>
                         <p>{selectedDetailsEvent.description || 'No information'}</p>
-                        <img src="/src/assets/divider.png" alt="divider" className="modal-divider"/>
+                        <img src={dividerImage} alt="divider" className="modal-divider"/>
                         <div className="modal-actions">
                             <button className="btn-cancel" onClick={() => { setShowDetailsModal(false); setSelectedDetailsEvent(null); }}>Close</button>
                         </div>
