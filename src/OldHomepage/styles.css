@@ -1,0 +1,377 @@
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; 
+}
+
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  color: #333;
+}
+
+
+
+
+header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+h2 {
+  margin-top: 24px;
+}
+
+.header {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 16px;
+}
+
+.button-group {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  display: flex;
+  gap: 8px;
+  z-index: 1002; 
+}
+
+.container {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  background: none;
+  box-shadow: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+.bannerCont {
+  width: 100%;
+  height: 300px; 
+  background-image: url('/images/bw.jpg'); 
+  background-size: cover;  
+  background-position: center; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+    text-decoration: none; 
+
+}
+
+.bannerCont h1 {
+  font-size: 48px;
+  color: #d7ce56;
+}
+
+.bannerCont p {
+  font-size: 20px;
+  color: #ffffff;
+  margin-top: 8px;
+}
+
+.searchBar {
+  margin-top: 32px;
+  padding: 12px 16px;
+  font-size: 16px;
+  width: 60%;
+  max-width: 500px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.trendingE {
+  text-align: left;
+  margin-top: -60px;
+}
+
+.trendingE h1, .abTitle h1
+ {
+  font-size: 40px;
+  color: #000;
+}
+
+
+
+
+.eventGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  justify-content: center;
+  padding: 32px;
+  gap: 32px;
+}
+
+.eventColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+  width: 50%;
+}
+
+.eventItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.eventPic {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.3s ease, border 0.3s ease;
+  border-radius: 8px;
+  display: block;
+  will-change: transform;
+}
+
+.eventPic:hover {
+  transform: scale(1.05);
+  border: 3px solid #282c34;
+  z-index: 1;
+  position: relative;
+}
+
+
+
+.eventText h3 {
+  font-size: 30px;
+  margin: 0;
+  color: #000;
+}
+
+.eventText p {
+  font-size: 21px;
+  margin-top: 8px;
+  color: #333;
+  
+}
+
+
+.trendingE h1,
+.aboutSection h1, .abTitle h1 {
+  font-size: 36px;
+  background-color: #282c34;
+  width: 100%; 
+  color: #ffffff;
+  padding: 25px 20px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+#nTitle 
+{
+    background-color: #282c34; 
+      color: #ffffff;
+}
+
+#tTitle 
+{
+    background-color: #282c34; 
+      color: #ffffff;
+
+
+}
+
+
+
+.aboutSection p 
+{
+ font-size: 30px;
+  max-width: 1700px;
+  margin: 0 auto;
+  line-height: 1.6;
+  padding-bottom: 10px;
+}
+
+
+.aboutSection h2 {
+  font-size: 36px;
+text-align: center;}
+
+
+
+.abText 
+{
+  max-width: 2000px;
+  margin: 0 auto;
+  padding: 0 32px;
+  text-align: left;
+  font-size: 18px;       
+  margin-bottom: 16px;  
+  font-size: 21px;
+
+
+}
+
+.abPics {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+}
+
+.abPics img
+{
+  width: 250px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.aboutSection p 
+{
+  text-align: center;
+}
+
+#moreTrending {
+ margin-top: 32px;
+  margin-bottom: 20px;
+  padding-left: 32px;
+  text-align: center;
+}
+
+#moreTrending a {
+  font-size: 30px;
+  color: #000;
+  text-decoration: underline;
+}
+
+#nEventsText 
+{
+  margin-top: 20px;
+}
+
+#ticGuide {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+#ticGuide h2
+{
+  font-size: 32px;       
+  margin-bottom: 16px; 
+  text-align: center; 
+}
+
+#ticGuide p
+{
+  font-size: 18px;       
+  margin-bottom: 16px;  
+  font-size: 21px;
+}
+
+
+#lMore p
+{
+  font-size: 21px;
+}
+
+
+
+#hTitle
+{
+  font-size: 64px;
+  color: #fafafa; 
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.6); 
+   margin-right: auto;  
+  margin-left: 20.5%;   
+  text-align: left;
+}
+
+.bannerCont h1 
+{
+  text-align: left;
+}
+
+
+#introP
+{
+ font-size: 25px;
+  margin-right: auto;   
+  margin-left: -68.5%;   
+  margin-bottom: -5.6%;
+  text-align: left;
+  font-weight: 600;
+ 
+}
+
+
+#ticGuide {
+  display: grid;
+  grid-template-columns: 1fr 1fr; 
+  gap: 16px;                      
+  padding: 32px;
+}
+
+#ticGuide h2 {
+  grid-column: 1 / -1;            
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+#ticGuide p {
+  margin: 8px 0;
+}
+
+
+#WWA 
+{
+  margin-top: 0px;
+}
+
+
+
+.guideStep:nth-child(even) .guideTitle {
+  transform: translateX(30px); /*R!!!!!!!!!!!!!!!*/
+}
+
+.guideStep.show .guideTitle {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+
+
+.guideTitle {
+  cursor: pointer;
+  font-size: 1.2rem;
+  margin: 0;
+  position: relative;
+  opacity: 0;
+  transform: translateX(-30px); /*L!!!!!!!!!!!*/
+  transition: all 0.6s ease;
+}
+
+
+
+.guideContent {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: max-height 0.8s ease, opacity 0.8s ease, transform 0.8s ease; /*SMOOTHER*/
+  padding: 0;
+}
+
+.guideContent.open {
+  max-height: 500px; /*all text*/
+  opacity: 1;
+  transform: translateY(0);
+  padding: 0.5rem 0;
+}
+
+#learnM {
+  padding-bottom: 100px;
+}
